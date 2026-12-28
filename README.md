@@ -8,7 +8,7 @@ MCMCtree uses a quadratic approximation to score a tree when `usedata = 2`. This
 
 ## Measured scope
 
-**About 20 to 45 times faster** on one 177-species plant dataset with an existing matrix. Our two complete dating runs were 30.52× and 32.05× faster. A second AI measured 19.6–44.1× on shorter runs and 26.9× and 35.3× with upstream's default `-O3`. The table separates the two sets of measurements. These are individual runs on a shared machine. A change of workload, machine or compiler can change the ratio substantially.
+**About 20 to 45 times faster** in the one-block experiment on 177 plant species with an existing matrix. Our two complete dating runs were 30.52× and 32.05× faster. A second AI measured 19.6–44.1× on shorter runs and 26.9× and 35.3× with upstream's default `-O3`. The table separates the two sets of measurements. These are individual runs on a shared machine. A change of workload, machine or compiler can change the ratio substantially.
 
 | Input | First AI, original comparison | Second AI, independent builds and inputs |
 |---|---:|---:|
